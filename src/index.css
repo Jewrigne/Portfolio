@@ -1,0 +1,53 @@
+@import "tailwindcss";
+
+@theme {
+  /* Palette validee en Phase 3 : fond sombre sobre + accent vert unique */
+  --color-bg: #05070d;
+  --color-surface: #141a2e;
+  --color-surface-hover: #1b2338;
+  --color-accent: #02c028;
+  --color-accent-hover: #02a622;
+  --color-text-primary: #f5f7fa;
+  --color-text-secondary: #9aa3b5;
+  --color-glass-bg: rgba(20, 26, 46, 0.35);
+  --color-glass-border: rgba(255, 255, 255, 0.12);
+
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--color-bg);
+  color: var(--color-text-primary);
+  font-family: var(--font-sans);
+}
+
+/* Theme clair - actif quand <html data-theme="light"> */
+[data-theme="light"] {
+  --color-bg: #f7f8fa;
+  --color-surface: #ffffff;
+  --color-surface-hover: #e7eaf0;
+  --color-accent: #02c028;
+  --color-accent-hover: #02a622;
+  --color-text-primary: #10131c;
+  --color-text-secondary: #55606f;
+  --color-glass-bg: rgba(255, 255, 255, 0.58);
+--color-glass-border: rgba(2, 192, 40, 0.1);
+}
+
+*,
+*::before,
+*::after {
+  transition: background-color 0.3s ease, color 0.3s ease, border-color 0.3s ease;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    transition: none;
+  }
+}

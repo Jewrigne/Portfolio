@@ -58,7 +58,7 @@ function FormationPage() {
 
         <div className="mt-10">
           <Button
-            href="/cv-cheikh-ahmadou-bamba.pdf"
+            href="/CV_Cheikh_Ahmadou_Seck.pdf"
             variant="primary"
             target="_blank"
             rel="noopener noreferrer"

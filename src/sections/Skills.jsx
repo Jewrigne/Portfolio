@@ -1,11 +1,11 @@
-import { motion } from 'framer-motion'
+import { m } from 'framer-motion'
 import SectionTitle from '../components/ui/SectionTitle'
 import Badge from '../components/ui/Badge'
 import { skillCategories } from '../data/skills'
 
 function CategoryCard({ category, index }) {
   return (
-    <motion.div
+    <m.div
       initial={{ opacity: 0, y: 24 }}
       whileInView={{ opacity: 1, y: 0 }}
       viewport={{ once: true, amount: 0.3 }}
@@ -20,7 +20,7 @@ function CategoryCard({ category, index }) {
           <Badge key={skill}>{skill}</Badge>
         ))}
       </div>
-    </motion.div>
+    </m.div>
   )
 }
 

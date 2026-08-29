@@ -1,4 +1,4 @@
-import { motion } from 'framer-motion'
+import { m } from 'framer-motion'
 import Button from '../components/ui/Button'
 import profilePhoto from '../assets/images/profile2.webp'
 import FloatingSkillIcons from '../components/ui/FloatingSkillIcons'
@@ -23,7 +23,7 @@ const floatCard = {
 
 function StatCard({ value, label, className, custom }) {
   return (
-    <motion.div
+    <m.div
       variants={floatCard}
       initial="hidden"
       animate="visible"
@@ -32,7 +32,7 @@ function StatCard({ value, label, className, custom }) {
 >
       <span className="text-accent font-extrabold text-2xl">{value}</span>
       <span className="text-text-secondary text-xs font-bold mt-1">{label}</span>
-    </motion.div>
+    </m.div>
   )
 }
 
@@ -56,7 +56,7 @@ function Hero() {
 
       <div className="max-w-6xl mx-auto px-4 md:px-6 pt-16 pb-24 md:pt-24 md:pb-32 grid md:grid-cols-[1fr_auto] gap-8 items-center">
         <div>
-          <motion.p
+          <m.p
             variants={fadeUp}
             initial="hidden"
             animate="visible"
@@ -64,9 +64,9 @@ function Hero() {
             className="text-accent text-sm font-bold uppercase tracking-wide mb-4"
           >
             Développeur Web Full-Stack — React & Laravel
-          </motion.p>
+          </m.p>
 
-          <motion.h1
+          <m.h1
             variants={fadeUp}
             initial="hidden"
             animate="visible"
@@ -74,9 +74,9 @@ function Hero() {
             className="text-4xl italic md:text-6xl font-extrabold text-text-primary max-w-3xl leading-tight"
           >
             Cheikh Ahmadou <br/> Bamba
-          </motion.h1>
+          </m.h1>
 
-        <motion.p
+        <m.p
             variants={fadeUp}
             initial="hidden"
             animate="visible"
@@ -87,9 +87,9 @@ function Hero() {
             applications complètes en solo — dont une pour un client réel et une
             pour ma propre entreprise. En Master 1, je recherche une alternance,
             un poste ou une mission freelance.
-        </motion.p>
+        </m.p>
 
-          <motion.div
+          <m.div
             variants={fadeUp}
             initial="hidden"
             animate="visible"
@@ -102,11 +102,11 @@ function Hero() {
             <Button href="/#contact" variant="secondary">
               Me contacter
             </Button>
-          </motion.div>
+          </m.div>
         </div>
 
         {/* Photo sans bordure dure, avec halo derriere */}
-        <motion.div
+        <m.div
           initial={{ opacity: 0, scale: 0.9 }}
           animate={{ opacity: 1, scale: 1 }}
           transition={{ duration: 0.6, ease: 'easeOut' }}
@@ -129,7 +129,7 @@ function Hero() {
           <StatCard value="2" label="Apps full-stack livrées" className="-bottom-8 -right-20" custom={1} />
           <StatCard value="1" label="Entreprise co-fondée" className="top-1/3 -right-24" custom={2} />
           <StatCard value="M1" label="Master en cours" className="bottom-1/4 -left-24" custom={3} />
-        </motion.div>
+        </m.div>
       </div>
     </section>
   )

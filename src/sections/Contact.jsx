@@ -1,4 +1,4 @@
-import { motion } from 'framer-motion'
+import { m } from 'framer-motion'
 import SectionTitle from '../components/ui/SectionTitle'
 import Button from '../components/ui/Button'
 import { FiMail, FiPhone } from 'react-icons/fi'
@@ -29,7 +29,7 @@ function ContactCard({ method, index }) {
   const Icon = method.icon
 
   return (
-    <motion.a
+    <m.a
       href={method.href}
       target={method.href.startsWith('http') ? '_blank' : undefined}
       rel={method.href.startsWith('http') ? 'noopener noreferrer' : undefined}
@@ -46,7 +46,7 @@ function ContactCard({ method, index }) {
         {method.label}
       </p>
       <p className="text-text-primary font-semibold text-lg">{method.value}</p>
-    </motion.a>
+    </m.a>
   )
 }
 

@@ -1,5 +1,5 @@
 import { useMemo } from 'react'
-import { motion } from 'framer-motion'
+import { m } from 'framer-motion'
 import { RxPencil2 } from 'react-icons/rx'
 import {
   SiReact,
@@ -89,7 +89,7 @@ function FloatingSkillIcons() {
   return (
     <div className="hidden md:block absolute inset-0 pointer-events-none">
       {placedIcons.map(({ Icon, top, left, size, duration, delay }, i) => (
-        <motion.div
+        <m.div
           key={i}
           className="absolute text-text-primary/25"
           style={{ top, left }}
@@ -106,7 +106,7 @@ function FloatingSkillIcons() {
           }}
         >
           <Icon size={size} />
-        </motion.div>
+        </m.div>
       ))}
     </div>
   )

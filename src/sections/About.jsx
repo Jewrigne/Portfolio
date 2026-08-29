@@ -1,4 +1,4 @@
-import { motion } from 'framer-motion'
+import { m } from 'framer-motion'
 import { Link } from 'react-router-dom'
 import SectionTitle from '../components/ui/SectionTitle'
 import { projects } from '../data/projects'
@@ -41,7 +41,7 @@ const featuredProjects = projects.filter((p) => p.featured)
 
 function TimelineItem({ milestone, index }) {
   return (
-    <motion.div
+    <m.div
       initial={{ opacity: 0, y: 24 }}
       whileInView={{ opacity: 1, y: 0 }}
       viewport={{ once: true, amount: 0.3 }}
@@ -83,7 +83,7 @@ function TimelineItem({ milestone, index }) {
           ))}
         </div>
       )}
-    </motion.div>
+    </m.div>
   )
 }
 

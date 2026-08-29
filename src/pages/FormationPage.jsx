@@ -1,4 +1,4 @@
-import { motion } from 'framer-motion'
+import { m } from 'framer-motion'
 import SeoHead from '../components/ui/SeoHead'
 import SectionTitle from '../components/ui/SectionTitle'
 import Button from '../components/ui/Button'
@@ -6,7 +6,7 @@ import { education } from '../data/education'
 
 function EducationItem({ item, index }) {
   return (
-    <motion.div
+    <m.div
       initial={{ opacity: 0, y: 20 }}
       animate={{ opacity: 1, y: 0 }}
       transition={{ duration: 0.5, delay: index * 0.1, ease: 'easeOut' }}
@@ -31,7 +31,7 @@ function EducationItem({ item, index }) {
           {item.description}
         </p>
       )}
-    </motion.div>
+    </m.div>
   )
 }
 

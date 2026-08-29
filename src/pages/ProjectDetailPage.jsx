@@ -1,5 +1,5 @@
 import { useParams, Link, Navigate } from 'react-router-dom'
-import { motion } from 'framer-motion'
+import { m } from 'framer-motion'
 import SeoHead from '../components/ui/SeoHead'
 import Badge from '../components/ui/Badge'
 import Button from '../components/ui/Button'
@@ -28,7 +28,7 @@ function ProjectDetailPage() {
           ← Retour aux projets
         </Link>
 
-        <motion.div
+        <m.div
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.5, ease: 'easeOut' }}
@@ -62,7 +62,7 @@ function ProjectDetailPage() {
               </Button>
             )}
           </div>
-        </motion.div>
+        </m.div>
 
         <div className="grid md:grid-cols-2 gap-6 mt-16">
           <section className="bg-glass-bg [backdrop-filter:blur(16px)_saturate(180%)] border border-glass-border rounded-3xl p-6">

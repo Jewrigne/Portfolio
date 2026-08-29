@@ -2,7 +2,7 @@ import { useState } from 'react'
 import { Link } from 'react-router-dom'
 import Button from '../ui/Button'
 import ThemeToggle from '../ui/ThemeToggle'
-import { motion, AnimatePresence } from 'framer-motion'
+import { m, AnimatePresence } from 'framer-motion'
 
 function Header() {
   const [menuOpen, setMenuOpen] = useState(false)
@@ -54,7 +54,7 @@ function Header() {
       {/* Menu mobile deplié, dans son propre panneau verre */}
       <AnimatePresence>
   {menuOpen && (
-    <motion.nav
+    <m.nav
       initial={{ opacity: 0, height: 0 }}
       animate={{ opacity: 1, height: 'auto' }}
       exit={{ opacity: 0, height: 0 }}
@@ -77,7 +77,7 @@ function Header() {
           Me contacter
         </Button>
       </div>
-    </motion.nav>
+    </m.nav>
   )}
 </AnimatePresence>
     </header>

@@ -10,6 +10,7 @@ function SeoHead({ title, description }) {
       <meta property="og:title" content={fullTitle} />
       <meta property="og:description" content={description} />
       <meta property="og:type" content="website" />
+      <meta property="og:image" content="https://portfolio-nine-taupe-egkm21o60o.vercel.app/favicon.svg" />
     </Helmet>
   )
 }
